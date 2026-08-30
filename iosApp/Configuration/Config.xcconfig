@@ -1,0 +1,7 @@
+TEAM_ID=
+
+PRODUCT_NAME=openstreetmap_compose_multiplatform
+PRODUCT_BUNDLE_IDENTIFIER=com.yokoro12.osmcomose.openstreetmap_compose_multiplatform.openstreetmap_compose_multiplatform$(TEAM_ID)
+
+CURRENT_PROJECT_VERSION=1
+MARKETING_VERSION=1.0
